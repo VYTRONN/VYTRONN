@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VYTRON — Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="script" href="script.js">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">VYTRON<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-hire">Hire me</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#projects" onclick="closeMenu()">Projects</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#contact" onclick="closeMenu()" class="btn-main" style="justify-content:center;margin-top:.5rem">Hire me</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-left">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Available for new projects
+    </div>
+    <h1>
+      Building
+      <em class="line2">Digital Products</em>
+      <span class="line3">That Scale.</span>
+    </h1>
+    <p class="hero-desc">
+      I'm <strong>VYTRON</strong> — a Full Stack Developer from <strong>Lagos, Nigeria</strong> crafting fast, modern web apps, mobile apps, and scalable backend systems.
+    </p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-main">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        View my work
+      </a>
+      <a href="#contact" class="btn-ghost">
+        Let's talk
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://www.youtube.com/@Michaelbakma" target="_blank" rel="noopener" class="social-pill">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+        YouTube
+      </a>
+      <a href="https://www.linkedin.com/in/mark-michael-2b7a78320" target="_blank" rel="noopener" class="social-pill">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+        LinkedIn
+      </a>
+      <a href="mailto:markmichealbakma126@gmail.com" class="social-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+        Email
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="avatar-wrap">
+      <div class="avatar-ring"></div>
+      <div class="avatar-ring2"></div>
+      <div class="avatar">VYTRON</div>
+    </div>
+    <div class="status-card">
+      <div class="status-icon" style="background:rgba(16,185,129,0.12)">✅</div>
+      <div>
+        <div class="status-card-label">Current status</div>
+        <div class="status-card-value">Open to work</div>
+      </div>
+    </div>
+    <div class="status-card">
+      <div class="status-icon" style="background:rgba(245,158,11,0.12)">📍</div>
+      <div>
+        <div class="status-card-label">Location</div>
+        <div class="status-card-value">Lagos, Nigeria 🇳🇬</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner" aria-hidden="true">
+    <div class="marquee-item">React <span>✦</span></div>
+    <div class="marquee-item">Next.js <span>✦</span></div>
+    <div class="marquee-item">Node.js <span>✦</span></div>
+    <div class="marquee-item">MongoDB <span>✦</span></div>
+    <div class="marquee-item">Full Stack Dev <span>✦</span></div>
+    <div class="marquee-item">Mobile Apps <span>✦</span></div>
+    <div class="marquee-item">Web Apps <span>✦</span></div>
+    <div class="marquee-item">REST APIs <span>✦</span></div>
+    <div class="marquee-item">UI/UX <span>✦</span></div>
+    <div class="marquee-item">React <span>✦</span></div>
+    <div class="marquee-item">Next.js <span>✦</span></div>
+    <div class="marquee-item">Node.js <span>✦</span></div>
+    <div class="marquee-item">MongoDB <span>✦</span></div>
+    <div class="marquee-item">Full Stack Dev <span>✦</span></div>
+    <div class="marquee-item">Mobile Apps <span>✦</span></div>
+    <div class="marquee-item">Web Apps <span>✦</span></div>
+    <div class="marquee-item">REST APIs <span>✦</span></div>
+    <div class="marquee-item">UI/UX <span>✦</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-label">What I offer</div>
+  <div class="section-title">Services built for <em>real business</em></div>
+  <p class="section-sub">From landing pages to full-scale platforms — I build digital products that work, look great, and grow with your business.</p>
+  <div class="services-grid">
+    <div class="service-card fade-up">
+      <div class="service-icon si-purple">🌐</div>
+      <div class="service-name">Web Development</div>
+      <div class="service-desc">Fast, responsive websites and web apps tailored to your brand. From landing pages to complex platforms with dashboards and user authentication.</div>
+      <div class="service-tags">
+        <span class="stag">React</span>
+        <span class="stag">Next.js</span>
+        <span class="stag">Node.js</span>
+        <span class="stag">MongoDB</span>
+      </div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon si-cyan">📱</div>
+      <div class="service-name">Mobile App Development</div>
+      <div class="service-desc">Cross-platform mobile apps that run smoothly on iOS and Android. Clean interfaces, fast performance, and seamless user experiences.</div>
+      <div class="service-tags">
+        <span class="stag">React Native</span>
+        <span class="stag">Cross-platform</span>
+        <span class="stag">iOS & Android</span>
+      </div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon si-amber">⚙️</div>
+      <div class="service-name">Backend & API Development</div>
+      <div class="service-desc">Robust REST APIs, database design, and server infrastructure. Built for reliability, security, and performance at scale.</div>
+      <div class="service-tags">
+        <span class="stag">Node.js</span>
+        <span class="stag">REST APIs</span>
+        <span class="stag">MongoDB</span>
+        <span class="stag">Auth</span>
+      </div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon si-green">🎨</div>
+      <div class="service-name">UI/UX & Frontend</div>
+      <div class="service-desc">Pixel-perfect, responsive interfaces that engage users. Custom animations, design systems, and interactive components that convert.</div>
+      <div class="service-tags">
+        <span class="stag">CSS/HTML</span>
+        <span class="stag">Animations</span>
+        <span class="stag">Responsive</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">About me</div>
+  <div class="section-title">A developer who <em>gets things done</em></div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>I'm <strong>VYTRON</strong>, a Full Stack Developer based in Lagos, Nigeria with a background in <strong>Computer Science</strong>. I specialize in building digital products — from clean frontends to scalable backends — that help businesses grow online.</p>
+      <p>Over the years, I've worked with businesses across Nigeria — including real estate firms and construction companies — to establish powerful digital presences. I care deeply about <strong>clean code, performance, and great user experiences</strong>.</p>
+      <p>Whether you need a professional website, a complex web application, or a mobile app — I'm the developer who will take your vision and turn it into reality.</p>
+      <div class="about-stats">
+        <div class="astat"><span class="astat-num">2+</span><div class="astat-label">Years experience</div></div>
+        <div class="astat"><span class="astat-num">5+</span><div class="astat-label">Projects delivered</div></div>
+        <div class="astat"><span class="astat-num">100%</span><div class="astat-label">Client satisfaction</div></div>
+        <div class="astat"><span class="astat-num">4</span><div class="astat-label">Core technologies</div></div>
+      </div>
+    </div>
+    <div class="about-right">
+      <div class="info-row">
+        <div class="info-icon">🎓</div>
+        <div><div class="info-label">Education</div><div class="info-value">BSc Computer Science</div></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">📍</div>
+        <div><div class="info-label">Location</div><div class="info-value">Lagos, Nigeria 🇳🇬</div></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">💼</div>
+        <div><div class="info-label">Availability</div><div class="info-value">Open to full-time & freelance</div></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">⚡</div>
+        <div><div class="info-label">Specialty</div><div class="info-value">Full stack web & mobile apps</div></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">🌍</div>
+        <div><div class="info-label">Remote work</div><div class="info-value">Available worldwide</div></div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">📧</div>
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-value" style="font-size:.85rem">markmichealbakma126@gmail.com</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+  <div class="section-label">Tech stack</div>
+  <div class="section-title">Tools I build <em>with</em></div>
+  <p class="section-sub">A focused stack of modern technologies I use to build fast, scalable, and beautiful applications.</p>
+  <div class="skills-grid">
+    <div class="skill-card fade-up"><span class="skill-emoji">⚛️</span><div class="skill-name">React</div><div class="skill-type">Frontend library</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="92%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">▲</span><div class="skill-name">Next.js</div><div class="skill-type">React framework</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="88%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">🟢</span><div class="skill-name">Node.js</div><div class="skill-type">Backend runtime</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="85%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">🍃</span><div class="skill-name">MongoDB</div><div class="skill-type">Database</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="80%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">💛</span><div class="skill-name">JavaScript</div><div class="skill-type">Core language</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="93%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">🎨</span><div class="skill-name">HTML/CSS</div><div class="skill-type">Web fundamentals</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="96%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">📱</span><div class="skill-name">Mobile Dev</div><div class="skill-type">Cross-platform</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="76%"></div></div></div>
+    <div class="skill-card fade-up"><span class="skill-emoji">🔌</span><div class="skill-name">REST APIs</div><div class="skill-type">Backend design</div><div class="skill-bar"><div class="skill-fill" style="width:0%" data-width="84%"></div></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">My work</div>
+  <div class="section-title">Featured <em>projects</em></div>
+  <p class="section-sub">Real-world websites and applications I've built for clients and businesses across Nigeria.</p>
+  <div class="projects-grid">
+
+    <div class="project-card fade-up">
+      <div class="project-img-wrap">
+        <img src="Screenshot__72_.png" alt="ConstructCraft website" loading="lazy" onerror="this.parentNode.innerHTML='<div class=\'project-img-placeholder\'>🏗️</div>'">
+      </div>
+      <div class="project-body">
+        <div class="project-chips"><span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">Responsive</span></div>
+        <div class="project-name">ConstructCraft</div>
+        <div class="project-desc">A bold, professional construction company website featuring an immersive hero, services showcase, project gallery, testimonials, team profiles, and contact flows.</div>
+        <div class="project-links">
+          <a href="#" class="plink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live site
+          </a>
+          <a href="#" class="plink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Source code
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-img-wrap">
+        <img src="Screenshot__73_.png" alt="iAD Nigeria Limited website" loading="lazy" onerror="this.parentNode.innerHTML='<div class=\'project-img-placeholder\'>🏢</div>'">
+      </div>
+      <div class="project-body">
+        <div class="project-chips"><span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">Real Estate</span></div>
+        <div class="project-name">iAD Nigeria Limited</div>
+        <div class="project-desc">Full corporate website for iAD Nigeria — a real estate & construction company. Features property listings, project galleries (NAF-iAD estates), team profiles, and client contact flow.</div>
+        <div class="project-links">
+          <a href="#" class="plink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live site
+          </a>
+          <a href="#" class="plink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Source code
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up">
+      <div class="project-img-wrap">
+        <img src="Screenshot__74_.png" alt="iAD Interactive UI" loading="lazy" onerror="this.parentNode.innerHTML='<div class=\'project-img-placeholder\'>📡</div>'">
+      </div>
+      <div class="project-body">
+        <div class="project-chips"><span class="chip">Animation</span><span class="chip">CSS</span><span class="chip">Interactive UI</span></div>
+        <div class="project-name">iAD Interactive Components</div>
+        <div class="project-desc">Advanced animated radar UI, interactive project cards with hover states, and custom commercial property showcase components built for the iAD Nigeria platform.</div>
+        <div class="project-links">
+          <a href="#" class="plink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Live site
+          </a>
+          <a href="#" class="plink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Source code
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="section-label">How I work</div>
+  <div class="section-title">My <em>process</em></div>
+  <p class="section-sub">Simple, transparent, and collaborative — from first conversation to final launch.</p>
+  <div class="process-steps">
+    <div class="process-step fade-up">
+      <div class="step-num">01</div>
+      <div class="step-title">Discovery call</div>
+      <div class="step-desc">We talk about your goals, timeline, and budget. I ask the right questions to understand exactly what you need before writing a single line of code.</div>
+    </div>
+    <div class="process-step fade-up">
+      <div class="step-num">02</div>
+      <div class="step-title">Plan & design</div>
+      <div class="step-desc">I map out the architecture, choose the right tech stack, and design the user experience. You see and approve the plan before build begins.</div>
+    </div>
+    <div class="process-step fade-up">
+      <div class="step-num">03</div>
+      <div class="step-title">Build & iterate</div>
+      <div class="step-desc">I build your product in sprints, sharing progress regularly. You give feedback, we refine — no surprises at the end.</div>
+    </div>
+    <div class="process-step fade-up">
+      <div class="step-num">04</div>
+      <div class="step-title">Launch & support</div>
+      <div class="step-desc">I deploy your product, test everything thoroughly, and provide post-launch support. Your success is my success.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Get in touch</div>
+  <div class="section-title">Ready to build <em>something great?</em></div>
+  <p class="section-sub">Whether you have a project in mind or just want to explore possibilities — reach out. I respond within 24 hours.</p>
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <a href="mailto:markmichealbakma126@gmail.com" class="cinfo-item">
+        <div class="cinfo-icon ci-purple">📧</div>
+        <div><div class="cinfo-label">Email me</div><div class="cinfo-value">markmichealbakma126@gmail.com</div></div>
+      </a>
+      <a href="https://www.linkedin.com/in/mark-michael-2b7a78320" target="_blank" rel="noopener" class="cinfo-item">
+        <div class="cinfo-icon ci-blue">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#60A5FA"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+        </div>
+        <div><div class="cinfo-label">LinkedIn</div><div class="cinfo-value">Mark Michael</div></div>
+      </a>
+      <a href="https://www.youtube.com/@Michaelbakma" target="_blank" rel="noopener" class="cinfo-item">
+        <div class="cinfo-icon ci-red">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#F87171"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+        </div>
+        <div><div class="cinfo-label">YouTube channel</div><div class="cinfo-value">@Michaelbakma</div></div>
+      </a>
+      <div class="cinfo-item" style="cursor:default">
+        <div class="cinfo-icon" style="background:rgba(245,158,11,0.12)">📍</div>
+        <div><div class="cinfo-label">Based in</div><div class="cinfo-value">Lagos, Nigeria 🇳🇬 — Available worldwide</div></div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-title">Send a message</div>
+      <div class="form-sub">Tell me about your project and I'll get back to you within 24 hours.</div>
+      <div id="form-fields">
+        <div class="form-row">
+          <div class="form-group"><label>Your name</label><input type="text" placeholder="John Doe" id="f-name"></div>
+          <div class="form-group"><label>Email address</label><input type="email" placeholder="you@company.com" id="f-email"></div>
+        </div>
+        <div class="form-group"><label>Project type</label>
+          <select id="f-type" style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:.8rem 1rem;color:var(--text);font-family:var(--font-body);font-size:.9rem;outline:none;width:100%;cursor:pointer">
+            <option value="" style="background:#0D0D14">Select a service...</option>
+            <option value="web" style="background:#0D0D14">Web development</option>
+            <option value="mobile" style="background:#0D0D14">Mobile app</option>
+            <option value="backend" style="background:#0D0D14">Backend / API</option>
+            <option value="fullstack" style="background:#0D0D14">Full stack project</option>
+            <option value="other" style="background:#0D0D14">Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Your message</label><textarea placeholder="Tell me about your project, timeline, and budget..." id="f-msg"></textarea></div>
+        <button class="form-submit" onclick="handleSubmit()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Send message
+        </button>
+      </div>
+      <div class="form-success" id="form-success">
+        <div style="font-size:2.5rem;margin-bottom:.75rem">✅</div>
+        <div style="font-family:var(--font-head);font-size:1.1rem;font-weight:700;margin-bottom:.5rem">Message sent!</div>
+        <div style="font-size:.875rem;color:var(--muted)">Thanks for reaching out. VYTRON will reply within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="footer-logo">VYTRON<span>.</span></a>
+  <p>© 2026 VYTRON. Full Stack Developer. Lagos, Nigeria.</p>
+  <div class="footer-socials">
+    <a href="https://www.youtube.com/@Michaelbakma" target="_blank" rel="noopener" class="fsoc" aria-label="YouTube">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.4 12 20.4 12 20.4s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/mark-michael-2b7a78320" target="_blank" rel="noopener" class="fsoc" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+    </a>
+    <a href="mailto:markmichealbakma126@gmail.com" class="fsoc" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
